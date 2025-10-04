@@ -1,0 +1,22 @@
+.navbarBgCustom {
+    background-color: hsl(240, 94%, 67%); /* Un color de fondo personalizado, como un gris oscuro */
+}
+
+/* Puedes añadir tus estilos personalizados aquí */
+
+/* Ejemplo: Cambiar el color del texto y añadir un efecto hover */
+.navLinkCustom {
+  color: #3384fc; /* Color por defecto */
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navLinkCustom:hover {
+  color: #0b5ed7; /* Color al pasar el cursor */
+  transform: translateY(-2px);
+}
+
+/* Ejemplo: Estilos para el enlace activo */
+.navLinkCustom.active {
+  font-weight: bold;
+}

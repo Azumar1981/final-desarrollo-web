@@ -1,0 +1,114 @@
+.footerContainer {
+  background-color: hsl(240, 94%, 67%); /* Fondo oscuro */
+  color: #ccc; /* Color de texto general */
+  padding: 60px 20px 20px; /* Más padding arriba para espacio */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente más moderna */
+}
+
+.footerContent {
+  display: flex;
+  justify-content: center; /* Centra las columnas */
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #444; /* Línea divisoria inferior */
+  padding-bottom: 40px; /* Espacio antes de la línea */
+  margin-bottom: 30px; /* Espacio después de la línea */
+}
+
+.column {
+  flex: 1;
+  padding: 0 30px; /* Más padding para separar las columnas */
+  min-width: 250px; /* Asegura que las columnas no se vuelvan demasiado pequeñas */
+  text-align: center; /* Centra el texto dentro de cada columna */
+}
+
+.columnTitle {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 25px; /* Más espacio debajo del título */
+  color: #eee; /* Color de título más claro */
+  position: relative;
+  text-transform: uppercase; /* Mayúsculas para los títulos */
+}
+
+/* Línea debajo de los títulos */
+.columnTitle::after {
+  content: '';
+  display: block;
+  width: 50px; /* Ancho de la línea */
+  height: 2px;
+  background-color: #555; /* Color de la línea */
+  margin: 10px auto 0; /* Centra la línea */
+}
+
+
+.description {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #bbb;
+}
+
+.linkList {
+  list-style: none;
+  padding: 0;
+}
+
+.linkList li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  line-height: 2.2; /* Más espacio entre enlaces */
+  transition: color 0.3s ease;
+}
+
+.linkList li a:hover {
+  color: #fff; /* Cambio de color al hacer hover */
+  text-decoration: none; /* No subrayado en hover para este estilo */
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center; /* Centra los íconos */
+  gap: 15px; /* Espacio entre íconos */
+  margin-top: 10px;
+}
+
+.socialIconLink {
+  width: 40px; /* Tamaño fijo para el círculo */
+  height: 40px; /* Tamaño fijo para el círculo */
+  border-radius: 50%; /* Forma de círculo */
+  background-color: #444; /* Fondo del círculo */
+  color: #eee; /* Color del ícono */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.1rem; /* Tamaño del ícono */
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.socialIconLink:hover {
+  background-color: #007bff; /* Color de fondo azul al hacer hover */
+  color: white; /* Color del ícono blanco al hacer hover */
+}
+
+.footerBottom {
+  text-align: center;
+  padding-top: 20px;
+  color: #aaa;
+  font-size: 0.8rem;
+}
+
+/* Media Queries para responsividad */
+@media (max-width: 768px) {
+  .footerContent {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .column {
+    padding: 20px 15px;
+    width: 100%;
+  }
+}
